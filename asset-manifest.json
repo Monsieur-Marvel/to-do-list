@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Monsieur-Marvel/to-do-list/static/css/main.64edad96.css",
+    "main.js": "/Monsieur-Marvel/to-do-list/static/js/main.362d725e.js",
+    "index.html": "/Monsieur-Marvel/to-do-list/index.html",
+    "main.64edad96.css.map": "/Monsieur-Marvel/to-do-list/static/css/main.64edad96.css.map",
+    "main.362d725e.js.map": "/Monsieur-Marvel/to-do-list/static/js/main.362d725e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64edad96.css",
+    "static/js/main.362d725e.js"
+  ]
+}
