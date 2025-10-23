@@ -1,0 +1,85 @@
+.calendar-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.react-calendar {
+  border: none !important;
+  width: 280px;
+  font-family: inherit;
+}
+
+.react-calendar__tile--active {
+  background: #2c3e50 !important;
+  color: white !important;
+  border-radius: 6px;
+}
+
+.react-calendar__tile--now {
+  color: white !important;
+  border-radius: 6px;
+}
+
+/* Center day numbers and dots neatly */
+.react-calendar__tile {
+  position: relative;
+  text-align: center;
+}
+
+.calendar-container {
+  max-width: 400px;
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Highlight selected date */
+.selected-day {
+  background-color: #007bff !important;
+  color: white !important;
+  border-radius: 50% !important;
+  font-weight: bold;
+}
+
+/* ✅ Highlight days with tasks */
+.has-task-day {
+  background-color: #ffe066 !important;
+  color: #333 !important;
+  border-radius: 50% !important;
+  font-weight: bold;
+}
+
+/* Hover effect */
+.react-calendar__tile:hover {
+  background-color: #e6e6e6 !important;
+  border-radius: 50% !important;
+}
+/* Center calendar and make it neat */
+.react-calendar {
+  border: none;
+  width: 100%;
+  background: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+}
+
+/* ✅ Subtle outline for today */
+.today {
+  border: 2px solid #007bff !important;
+  border-radius: 50% !important;
+  color: #007bff !important;
+  font-weight: bold;
+}
+
+/* ✅ Task dot under the date */
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: #c0beb9;
+  border-radius: 50%;
+  margin: 2px auto 0;
+}
